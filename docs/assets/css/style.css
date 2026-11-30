@@ -89,3 +89,22 @@ footer a{color:#fff}
 .reg-card p{margin:0 0 10px;color:var(--muted)}
 .reg-card .deadline{color:var(--text);margin-bottom:18px}
 .reg-icon{width:56px;height:56px;color:var(--accent)}
+.sub{text-align:center;margin:10px 0 18px;font-size:1.2rem;color:var(--accent-dark)}
+.featured-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;max-width:860px;margin:0 auto}
+.featured-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:20px 22px;box-shadow:0 2px 10px rgba(20,40,90,.06)}
+.featured-card h4{margin:10px 0 8px;font-size:1.05rem;line-height:1.35}
+.featured-card a{text-decoration:none}.featured-card a:hover{text-decoration:underline}
+.featured-card p{margin:0 0 4px;color:var(--muted);font-size:.92rem}
+.featured-card .presenter{color:var(--text);font-weight:700}
+/* compact registration, side by side */
+#registration{padding:40px 0}
+#registration h2{margin-bottom:22px;font-size:1.6rem}
+#registration .lead{margin-bottom:18px;font-size:.95rem}
+.reg-grid{grid-template-columns:repeat(2,1fr);gap:14px;max-width:620px}
+.reg-card{padding:16px 14px}
+.reg-icon{width:34px;height:34px}
+.reg-card h3{margin:6px 0 4px;font-size:1.02rem}
+.reg-card p{font-size:.84rem;margin:0 0 6px}
+.reg-card .deadline{margin-bottom:12px}
+.reg-card .btn{padding:8px 18px;font-size:.88rem}
+@media(max-width:480px){.reg-grid{gap:8px}.reg-card{padding:12px 8px}.reg-card .btn{padding:7px 10px;font-size:.8rem}}

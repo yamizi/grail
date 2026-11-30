@@ -9,6 +9,29 @@
   var countEls = document.querySelectorAll("[data-poster-count]");
   for (var i = 0; i < countEls.length; i++) countEls[i].textContent = all.length;
 
+  // Featured papers on the home page: posters with an award (Highlight / Spotlight) or featured: true
+  var feat = document.getElementById("featured-list");
+  if (feat) {
+    all.filter(function (p) { return p.award || p.featured; }).forEach(function (p) {
+      var c = document.createElement("article");
+      c.className = "featured-card";
+      var badge = document.createElement("span");
+      badge.className = "tag tag-award";
+      badge.textContent = "★ " + (p.award ? p.venue + " " + p.award : p.venue);
+      var h = document.createElement("h4");
+      if (p.link) { var a = document.createElement("a"); a.href = p.link; a.target = "_blank"; a.rel = "noopener"; a.textContent = p.title; h.appendChild(a); }
+      else h.textContent = p.title;
+      var who = document.createElement("p");
+      who.textContent = (p.authors || []).join(", ");
+      var pr = document.createElement("p");
+      pr.className = "presenter";
+      pr.textContent = "Presented by " + p.presenterName;
+      c.appendChild(badge); c.appendChild(h); c.appendChild(who); c.appendChild(pr);
+      feat.appendChild(c);
+    });
+    if (!feat.children.length) { feat.parentNode.removeChild(feat.previousElementSibling); feat.parentNode.removeChild(feat); }
+  }
+
   var list = document.getElementById("poster-list");
   if (!list) return;
 

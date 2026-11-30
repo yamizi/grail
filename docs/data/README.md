@@ -13,3 +13,5 @@ Helper: `powershell -File tools/add_poster.ps1` asks for the fields and appends 
 Edit `docs/data/posters.js` directly on github.com (pencil icon), commit, and the site updates in ~1 minute.
 
 - **Status**: status: "confirmed" or "pending" (badge on the card).
+
+- **Featured**: posters with an ward appear under "Featured papers" on the home page; add eatured: true to feature any other poster.
