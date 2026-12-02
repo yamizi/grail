@@ -12,14 +12,14 @@ window.POSTERS = [
   {
     id: "cov2pose", enabled: true, status: "pending", topic: "Computer vision & 3D", group: "CVI2", venue: "CVPR 2026", award: "Highlight",
     title: "Cov2Pose: Leveraging Spatial Covariance for Direct Manifold-aware 6-DoF Object Pose Estimation",
-    authors: ["Nassim Ali Ousalah", "Peyman Rostami", "Gaudillière", "Koumandakis", "Kacem", "Ghorbel", "Aouada"],
+    authors: ["Nassim Ali Ousalah", "Peyman Rostami", "Vincent Gaudillière", "Emmanuel Koumandakis", "Anis Kacem", "Enjie Ghorbel", "Djamila Aouada"],
     presenter: "",
     link: "https://cvpr.thecvf.com/virtual/2026/poster/38768"
   },
   {
     id: "dense-associative-memory", enabled: true, status: "pending", topic: "Foundations & reinforcement learning", group: "SEDAN", venue: "ICML 2026",
     title: "Geometric Entropy and Retrieval Phase Transitions in Continuous Dense Associative Memory",
-    authors: ["Tatiana Petrova", "E. Polyachenko", "Radu State"],
+    authors: ["Tatiana Petrova", "Evgeny Polyachenko", "Radu State"],
     presenter: "",
     link: "https://icml.cc/virtual/2026/poster/64298"
   },
@@ -40,7 +40,7 @@ window.POSTERS = [
   {
     id: "capability-estimation", enabled: true, status: "confirmed", topic: "Trustworthy AI: evaluation, explainability & watermarking", group: "SerVal", venue: "AAAI 2026",
     title: "On the Evaluation of Capability Estimation Methods for Large Language Models",
-    authors: ["Q. Hu", "J. Wen", "Y. Zhang", "Maxime Cordy", "Y. Lyu"],
+    authors: ["Qiang Hu", "Jin Wen", "Yao Zhang", "Maxime Cordy", "Yongqiang Lyu"],
     presenter: "",
     link: "https://ojs.aaai.org/index.php/AAAI/article/view/40368"
   },
@@ -82,7 +82,7 @@ window.POSTERS = [
   {
     id: "feature-context-consistency", enabled: true, status: "confirmed", topic: "Trustworthy AI: evaluation, explainability & watermarking", group: "SerVal", venue: "NeurIPS 2026",
     title: "Feature-Context Consistency: Unsupervised Adversarial Detection with Drift Stability on Attributed Graphs",
-    authors: ["Bayram", "Cordy"],
+    authors: ["Firas Bayram", "Maxime Cordy"],
     presenter: "",
     link: "",
     note: "Paper not yet publicly available."
@@ -90,28 +90,28 @@ window.POSTERS = [
   {
     id: "confetti", enabled: true, status: "confirmed", topic: "Trustworthy AI: evaluation, explainability & watermarking", group: "SerVal", venue: "AAAI 2026",
     title: "Counterfactual eXplainable AI (XAI) Method for Deep Learning-Based Multivariate Time Series Classification (CONFETTI)",
-    authors: ["Paredes Cetina", "Benguessoum", "De Paula Lourenço", "Kubler"],
+    authors: ["Alan Gabriel Paredes Cetina", "Kaouther Benguessoum", "Raoni Lourenço", "Sylvain Kubler"],
     presenter: "",
     link: "https://ojs.aaai.org/index.php/AAAI/article/view/38792"
   },
   {
     id: "swyb", enabled: true, status: "confirmed", topic: "Language models & NLP", group: "SerVal", venue: "EMNLP 2026",
     title: "Stay Within Your Bounds: Distance-Guided Decoding for Guaranteed Context-Free Grammar Compliance (SWYB)",
-    authors: ["Collura", "Tit", "Giunchiglia", "Papadakis", "Cordy"],
+    authors: ["Vincenzo Collura", "Karim Tit", "Eleonora Giunchiglia", "Mike Papadakis", "Maxime Cordy"],
     presenter: "",
     link: "https://arxiv.org/abs/2608.28229"
   },
   {
     id: "synthetic-semantic-supervision", enabled: true, status: "confirmed", topic: "AI for software engineering & agents", group: "SerVal", venue: "EMNLP 2026",
     title: "Synthetic Semantic Supervision for Contrastive Code Representation Learning in Small Transformers: An Empirical Study",
-    authors: ["Paulsen", "Tambon", "Papadakis", "Yoo"],
+    authors: ["Kenneth Paulsen", "Florian Tambon", "Mike Papadakis", "Shin Yoo"],
     presenter: "",
     link: "https://arxiv.org/abs/2609.03702"
   },
   {
     id: "specvalidator", enabled: true, status: "confirmed", topic: "AI for software engineering & agents", group: "SerVal", venue: "EMNLP 2026",
     title: "Language Defects in Code Generation Prompts: Empirical Impact and Lightweight Detection (SpecValidator)",
-    authors: ["Akli", "Papadakis", "Cordy", "Le Traon"],
+    authors: ["Amal Akli", "Mike Papadakis", "Maxime Cordy", "Yves Le Traon"],
     presenter: "",
     link: "https://arxiv.org/abs/2604.24703"
   },
@@ -158,5 +158,6 @@ window.POSTERS = [
     link: "https://aclanthology.org/2026.emnlp-main.829/"
   }
 ];
+
 
 
